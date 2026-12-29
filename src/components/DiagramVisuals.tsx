@@ -43,7 +43,7 @@ export const DiagramVisual: React.FC<DiagramVisualProps> = ({ type }) => {
             fontFamily="JetBrains Mono, monospace"
             fontSize="9.5"
           >
-            HACKATHON · TEAM
+            CAPSTONE · TEAM
           </text>
           <text
             x="258"

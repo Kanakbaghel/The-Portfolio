@@ -67,7 +67,7 @@ export default function App() {
                 </p>
 
                 <h1 className="font-display text-[clamp(2.2rem,4.4vw,3.85rem)] font-semibold tracking-[-0.03em] leading-[1.06] text-[#121316]">
-                  Finance-grounded analytics,{' '}
+                  Data analytics with a finance edge,{' '}
                   <span className="font-editorial italic font-normal text-[#1D4ED8]">
                     machine learning
                   </span>
@@ -77,7 +77,8 @@ export default function App() {
                 <p className="text-base md:text-[17px] text-[#52555E] leading-relaxed max-w-xl">
                   I&apos;m Kanak Baghel, based in Faridabad, Haryana. Combining a BBA in Financial
                   Investment Analysis with an IIT Guwahati PG certification in Data Science &amp;
-                  GenAI, I focus on data analytics, machine learning, AI agents, and app building.
+                  GenAI, I&apos;m a data analyst working with SQL, Python, Power BI and Tableau, and I also build
+                  ML models and AI agents.
                 </p>
               </div>
 
@@ -91,6 +92,16 @@ export default function App() {
                 </a>
 
                 <div className="flex items-center gap-4 sm:gap-5 text-sm font-medium text-[#52555E]">
+                  <a
+                    href="/Kanak_Baghel_Resume.pdf"
+                    download
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 hover:text-[#121316] transition-colors whitespace-nowrap"
+                  >
+                    <span>Résumé</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
                   <a
                     href={PROFILE.links.githubRepos}
                     target="_blank"
@@ -169,7 +180,7 @@ export default function App() {
             <div className="space-y-2.5 max-w-xl">
               <p className="text-xs font-mono text-[#6E717B]">Selected Work</p>
               <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-[#121316]">
-                Main projects across AI agents, datathons &amp; open source
+                Main projects across analytics, datathons &amp; AI agents
               </h2>
             </div>
 
@@ -203,9 +214,9 @@ export default function App() {
 
           {activeFilter === 'all' ? (
             <div className="space-y-6">
-              {/* Row 1 & 2: Sanyam, Invoice Chaser, IsoTherm, AutoPatch PR Agent */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {PROJECTS.filter((p) => p.category === 'agents').map((project) => (
+              {/* Analytics, ML and open data first */}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {PROJECTS.filter((p) => p.category !== 'agents').map((project) => (
                   <ProjectCard
                     key={project.id}
                     project={project}
@@ -215,9 +226,9 @@ export default function App() {
                 ))}
               </div>
 
-              {/* Row 3: The Data Science Journey, Vaani, FoodMatrix */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {PROJECTS.filter((p) => p.category !== 'agents').map((project) => (
+              {/* Sanyam, Invoice Chaser, IsoTherm, AutoPatch PR Agent */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {PROJECTS.filter((p) => p.category === 'agents').map((project) => (
                   <ProjectCard
                     key={project.id}
                     project={project}
